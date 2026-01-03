@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All the Above Transportation - User Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #f8f9fa;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #2563eb;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2563eb;
+        }
+
+        h3 {
+            color: #1e40af;
+            font-size: 1.4em;
+            margin: 25px 0 15px 0;
+        }
+
+        h4 {
+            color: #374151;
+            font-size: 1.2em;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #4b5563;
+        }
+
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #4b5563;
+        }
+
+        .feature-box {
+            background: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .feature-box h4 {
+            color: #2563eb;
+            margin-top: 0;
+        }
+
+        .tip {
+            background: #f0fdf4;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .tip strong {
+            color: #059669;
+        }
+
+        .warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .warning strong {
+            color: #d97706;
+        }
+
+        .credentials {
+            background: #f3f4f6;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 20px 0;
+        }
+
+        .credentials h4 {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            margin-top: 0;
+        }
+
+        .credentials p {
+            margin: 5px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f9fafb;
+        }
+
+        .toc {
+            background: #f9fafb;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: #2563eb;
+        }
+
+        .toc ul {
+            list-style: none;
+            margin: 0;
+        }
+
+        .toc li {
+            padding: 8px 0;
+        }
+
+        .toc a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .toc a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .section {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+
+            .header {
+                background: #2563eb;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>All the Above Transportation</h1>
+        <p>Transportation Management System - User Guide</p>
+    </div>
+
+    <div class="section toc">
+        <h3>Table of Contents</h3>
+        <ul>
+            <li><a href="#getting-started">1. Getting Started</a></li>
+            <li><a href="#admin-portal">2. Admin Portal</a></li>
+            <li><a href="#driver-portal">3. Driver Portal</a></li>
+            <li><a href="#client-portal">4. Client Portal</a></li>
+            <li><a href="#support">5. Support & Troubleshooting</a></li>
+        </ul>
+    </div>
+
+    <div class="section" id="getting-started">
+        <h2>1. Getting Started</h2>
+
+        <h3>System Overview</h3>
+        <p>The All the Above Transportation Management System is a comprehensive platform designed to streamline ride scheduling, dispatch, and management. The system consists of three main portals:</p>
+
+        <ul>
+            <li><strong>Admin Portal:</strong> Full system management including ride creation, driver assignment, client management, and reporting</li>
+            <li><strong>Driver Portal:</strong> View assigned rides and update ride status in real-time</li>
+            <li><strong>Client Portal:</strong> View scheduled rides and track ride progress</li>
+        </ul>
+
+        <h3>Accessing the System</h3>
+        <p>Navigate to the system URL and log in with your provided credentials. The system will automatically direct you to your appropriate portal based on your role.</p>
+
+        <div class="credentials">
+            <h4>Test Account Credentials</h4>
+            <p><strong>Admin Account:</strong></p>
+            <p>Email: admin@atatransport.com</p>
+            <p>Password: admin123</p>
+            <br>
+            <p><strong>Driver Account (Example):</strong></p>
+            <p>Email: driver1@atatransport.com</p>
+            <p>Password: driver123</p>
+            <br>
+            <p><strong>Client Account (Example):</strong></p>
+            <p>Email: client1@atatransport.com</p>
+            <p>Password: client123</p>
+        </div>
+
+        <div class="warning">
+            <strong>Important:</strong> Change default passwords upon first login to maintain security.
+        </div>
+    </div>
+
+    <div class="section" id="admin-portal">
+        <h2>2. Admin Portal</h2>
+
+        <p>The Admin Portal provides complete control over all aspects of the transportation system.</p>
+
+        <h3>Dashboard</h3>
+        <p>The dashboard provides an at-a-glance view of your operation:</p>
+        <ul>
+            <li><strong>Today's Rides:</strong> Total number of rides scheduled for today</li>
+            <li><strong>Active Drivers:</strong> Number of drivers currently available</li>
+            <li><strong>Active Clients:</strong> Total active client accounts</li>
+            <li><strong>Completed Rides:</strong> Number of rides completed today</li>
+        </ul>
+
+        <div class="feature-box">
+            <h4>Quick Stats</h4>
+            <p>The dashboard updates in real-time as rides are completed, drivers check in, and new clients are added.</p>
+        </div>
+
+        <h3>Managing Rides</h3>
+
+        <h4>Creating a New Ride</h4>
+        <ol>
+            <li>Click "All Rides" in the navigation menu</li>
+            <li>Click the "Schedule New Ride" button</li>
+            <li>Fill in the required information:
+                <ul>
+                    <li>Select a client from the dropdown</li>
+                    <li>Enter passenger name</li>
+                    <li>Set pickup and dropoff addresses</li>
+                    <li>Choose date and pickup time</li>
+                    <li>Optionally assign a driver</li>
+                    <li>Add any special instructions or notes</li>
+                </ul>
+            </li>
+            <li>Click "Schedule Ride" to save</li>
+        </ol>
+
+        <h4>Editing a Ride</h4>
+        <ol>
+            <li>Find the ride in the All Rides view</li>
+            <li>Click the "Edit" button next to the ride</li>
+            <li>Modify the necessary fields</li>
+            <li>Click "Save Changes"</li>
+        </ol>
+
+        <h4>Assigning Drivers</h4>
+        <p>Drivers can be assigned when creating a ride or added later:</p>
+        <ol>
+            <li>Click "Assign" next to an unassigned ride</li>
+            <li>Select an available driver from the list</li>
+            <li>Click "Assign Driver" to confirm</li>
+        </ol>
+
+        <div class="tip">
+            <strong>Pro Tip:</strong> Use the Weekly View to see all rides for the week at a glance and identify unassigned rides quickly.
+        </div>
+
+        <h4>Cancelling a Ride</h4>
+        <ol>
+            <li>Click on the ride you want to cancel</li>
+            <li>Click the "Cancel" button</li>
+            <li>Select cancellation type (Client Cancellation or Operational)</li>
+            <li>Provide a reason for the cancellation</li>
+            <li>Click "Confirm Cancellation"</li>
+        </ol>
+
+        <h3>Client Management</h3>
+
+        <h4>Adding a New Client</h4>
+        <ol>
+            <li>Navigate to "Clients" in the menu</li>
+            <li>Click "Add New Client"</li>
+            <li>Enter client details:
+                <ul>
+                    <li>Name</li>
+                    <li>Email address</li>
+                    <li>Phone number</li>
+                    <li>Default pickup address</li>
+                    <li>Billing rate (per ride)</li>
+                </ul>
+            </li>
+            <li>Click "Add Client"</li>
+        </ol>
+
+        <h4>Editing Client Information</h4>
+        <ol>
+            <li>Find the client in the Clients list</li>
+            <li>Click the "Edit" button</li>
+            <li>Update necessary information</li>
+            <li>Click "Save Changes"</li>
+        </ol>
+
+        <h3>Driver Management</h3>
+
+        <h4>Adding a New Driver</h4>
+        <ol>
+            <li>Navigate to "Drivers" in the menu</li>
+            <li>Click "Add New Driver"</li>
+            <li>Enter driver details:
+                <ul>
+                    <li>Name</li>
+                    <li>Email address</li>
+                    <li>Phone number</li>
+                    <li>Select work days</li>
+                </ul>
+            </li>
+            <li>Click "Add Driver"</li>
+        </ol>
+
+        <h4>Managing Driver Status</h4>
+        <p>Driver status is updated automatically based on their assigned rides. You can view:</p>
+        <ul>
+            <li><strong>Available:</strong> Ready to accept new assignments</li>
+            <li><strong>Busy:</strong> Currently on an active ride</li>
+            <li><strong>Off-Duty:</strong> Not working today</li>
+        </ul>
+
+        <h3>Recurring Schedules</h3>
+
+        <h4>Creating a Recurring Schedule</h4>
+        <ol>
+            <li>Navigate to "Recurring Schedules"</li>
+            <li>Click "Create New Schedule"</li>
+            <li>Fill in the schedule details:
+                <ul>
+                    <li>Select client</li>
+                    <li>Enter passenger name</li>
+                    <li>Set pickup and dropoff addresses</li>
+                    <li>Choose pickup time</li>
+                    <li>Optionally add return time</li>
+                    <li>Select days of the week (Monday, Tuesday, etc.)</li>
+                    <li>Set start date and optional end date</li>
+                </ul>
+            </li>
+            <li>Click "Create Schedule"</li>
+        </ol>
+
+        <div class="tip">
+            <strong>Pro Tip:</strong> Recurring schedules automatically generate rides for the selected days. This saves time for regular appointments like dialysis, school runs, or weekly shopping trips.
+        </div>
+
+        <h3>Weekly Schedule View</h3>
+        <p>The Weekly View provides a calendar-style overview:</p>
+        <ul>
+            <li>View all rides for the selected week</li>
+            <li>Organized by day and driver</li>
+            <li>Quickly identify gaps or conflicts</li>
+            <li>Use navigation buttons to move between weeks</li>
+        </ul>
+
+        <h3>Reports</h3>
+        <p>Generate comprehensive reports for billing and analysis:</p>
+
+        <h4>Available Reports</h4>
+        <ul>
+            <li><strong>Ride Summary:</strong> Overview of all rides in a date range</li>
+            <li><strong>Client Billing:</strong> Detailed billing information per client</li>
+            <li><strong>Driver Performance:</strong> Rides completed per driver</li>
+            <li><strong>Cancellation Report:</strong> Analysis of cancelled rides</li>
+        </ul>
+
+        <h4>Generating a Report</h4>
+        <ol>
+            <li>Navigate to "Reports"</li>
+            <li>Select date range using the date pickers</li>
+            <li>Choose report type</li>
+            <li>Click "Generate Report"</li>
+            <li>Use "Export to CSV" to download data for further analysis</li>
+        </ol>
+    </div>
+
+    <div class="section" id="driver-portal">
+        <h2>3. Driver Portal</h2>
+
+        <p>The Driver Portal is designed for simplicity and ease of use on mobile devices.</p>
+
+        <h3>Viewing Your Rides</h3>
+        <p>When you log in, you'll see all rides assigned to you:</p>
+        <ul>
+            <li>Today's rides appear at the top</li>
+            <li>Upcoming rides are shown below</li>
+            <li>Color-coded status indicators help identify ride state</li>
+        </ul>
+
+        <h3>Ride Status Updates</h3>
+
+        <h4>Updating Status</h4>
+        <ol>
+            <li>Find the ride in your list</li>
+            <li>Click on the ride to expand details</li>
+            <li>Use the status buttons to update:
+                <ul>
+                    <li><strong>Start Trip:</strong> Click when you begin driving to pickup</li>
+                    <li><strong>Passenger Picked Up:</strong> Click when passenger is in vehicle</li>
+                    <li><strong>Complete:</strong> Click when ride is finished</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="warning">
+            <strong>Important:</strong> Always update ride status promptly. This keeps dispatch informed and provides real-time updates to clients.
+        </div>
+
+        <h3>Ride Information</h3>
+        <p>Each ride card displays:</p>
+        <ul>
+            <li>Client/Passenger name</li>
+            <li>Pickup address (click to open in maps)</li>
+            <li>Dropoff address (click to open in maps)</li>
+            <li>Scheduled pickup time</li>
+            <li>Special instructions or notes</li>
+            <li>Contact phone number</li>
+        </ul>
+
+        <h3>Getting Directions</h3>
+        <p>Click on any address to open it in your device's default maps application for turn-by-turn directions.</p>
+
+        <div class="tip">
+            <strong>Pro Tip:</strong> Review tomorrow's rides at the end of your shift to plan your route and timing for the next day.
+        </div>
+    </div>
+
+    <div class="section" id="client-portal">
+        <h2>4. Client Portal</h2>
+
+        <p>The Client Portal provides visibility into scheduled transportation services.</p>
+
+        <h3>Viewing Scheduled Rides</h3>
+        <p>Your portal displays:</p>
+        <ul>
+            <li>All upcoming rides</li>
+            <li>Historical ride information</li>
+            <li>Real-time status updates</li>
+        </ul>
+
+        <h3>Ride Details</h3>
+        <p>Click on any ride to view:</p>
+        <ul>
+            <li>Scheduled pickup time and date</li>
+            <li>Pickup and dropoff locations</li>
+            <li>Assigned driver name</li>
+            <li>Current ride status</li>
+            <li>Any special notes or instructions</li>
+        </ul>
+
+        <h3>Real-Time Updates</h3>
+        <p>Ride status updates automatically as your driver progresses:</p>
+        <ul>
+            <li><strong>Scheduled:</strong> Ride is confirmed</li>
+            <li><strong>En Route:</strong> Driver is on the way to pickup</li>
+            <li><strong>Picked Up:</strong> Passenger is in the vehicle</li>
+            <li><strong>Completed:</strong> Ride has been completed</li>
+        </ul>
+
+        <h3>Recurring Schedules</h3>
+        <p>View your recurring transportation schedules to see regular appointments and standing rides.</p>
+
+        <div class="tip">
+            <strong>Need Changes?</strong> Contact your transportation coordinator to request changes to rides or schedules. Contact information is available in your portal.
+        </div>
+    </div>
+
+    <div class="section" id="support">
+        <h2>5. Support & Troubleshooting</h2>
+
+        <h3>Common Issues</h3>
+
+        <h4>Cannot Log In</h4>
+        <ul>
+            <li>Verify you're using the correct email address</li>
+            <li>Ensure caps lock is off when entering password</li>
+            <li>Contact your administrator if you've forgotten your password</li>
+        </ul>
+
+        <h4>Not Seeing Expected Rides</h4>
+        <ul>
+            <li>Verify you're looking at the correct date</li>
+            <li>Check filter settings if applicable</li>
+            <li>Contact dispatch if rides are missing</li>
+        </ul>
+
+        <h4>Changes Not Saving</h4>
+        <ul>
+            <li>Ensure you have a stable internet connection</li>
+            <li>Try refreshing your browser</li>
+            <li>Clear your browser cache if problems persist</li>
+        </ul>
+
+        <h3>Best Practices</h3>
+
+        <h4>For Administrators</h4>
+        <ul>
+            <li>Schedule rides as far in advance as possible</li>
+            <li>Assign drivers early to allow for route planning</li>
+            <li>Review and adjust recurring schedules regularly</li>
+            <li>Run reports weekly to identify trends and issues</li>
+            <li>Keep client and driver information up to date</li>
+        </ul>
+
+        <h4>For Drivers</h4>
+        <ul>
+            <li>Check your schedule at the start of each day</li>
+            <li>Update ride status promptly at each stage</li>
+            <li>Review special instructions before starting each ride</li>
+            <li>Contact dispatch immediately if issues arise</li>
+            <li>Plan your route to optimize efficiency</li>
+        </ul>
+
+        <h4>For Clients</h4>
+        <ul>
+            <li>Check ride confirmations the day before</li>
+            <li>Be ready 5-10 minutes before scheduled pickup</li>
+            <li>Contact your coordinator as early as possible for changes</li>
+            <li>Keep your contact information current</li>
+        </ul>
+
+        <h3>Getting Help</h3>
+        <p>If you need assistance:</p>
+        <ul>
+            <li><strong>Drivers:</strong> Contact dispatch during business hours</li>
+            <li><strong>Clients:</strong> Contact your transportation coordinator</li>
+            <li><strong>Technical Issues:</strong> Contact system support</li>
+        </ul>
+
+        <div class="feature-box">
+            <h4>System Benefits</h4>
+            <ul>
+                <li>Real-time updates and communication</li>
+                <li>Automated scheduling saves time</li>
+                <li>Better coordination between drivers and dispatch</li>
+                <li>Improved visibility for all stakeholders</li>
+                <li>Comprehensive reporting for billing and analysis</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Glossary</h2>
+        <table>
+            <tr>
+                <th>Term</th>
+                <th>Definition</th>
+            </tr>
+            <tr>
+                <td><strong>Ride</strong></td>
+                <td>A single transportation trip from pickup to dropoff location</td>
+            </tr>
+            <tr>
+                <td><strong>Recurring Schedule</strong></td>
+                <td>An automated schedule that creates rides on specified days of the week</td>
+            </tr>
+            <tr>
+                <td><strong>Dispatch</strong></td>
+                <td>The process of assigning drivers to rides and coordinating transportation</td>
+            </tr>
+            <tr>
+                <td><strong>Status</strong></td>
+                <td>The current state of a ride (scheduled, en-route, picked-up, completed, cancelled)</td>
+            </tr>
+            <tr>
+                <td><strong>Client</strong></td>
+                <td>An organization or individual who books transportation services</td>
+            </tr>
+            <tr>
+                <td><strong>Passenger</strong></td>
+                <td>The person being transported (may be different from the client)</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
